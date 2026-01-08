@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="lv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,25 +8,77 @@
     <style>
         body {
             margin: 0;
-            height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #f3e5f5, #ede7f6);
+            padding: 0;
             font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f3e5f5, #ede7f6);
+            color: #4a148c;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px;
+            text-align: center;
         }
 
         h1 {
             font-size: 64px;
-            color: #7b1fa2; /* violets */
-            text-shadow: 2px 2px 8px rgba(123, 31, 162, 0.4);
-            letter-spacing: 3px;
+            color: #7b1fa2;
+            text-shadow: 2px 2px 10px rgba(123, 31, 162, 0.4);
+            margin-bottom: 30px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            margin-bottom: 30px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            font-size: 20px;
+        }
+
+        ul li {
+            background: rgba(255, 255, 255, 0.6);
+            margin: 10px auto;
+            padding: 15px;
+            max-width: 400px;
+            border-radius: 12px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        .final-text {
+            margin-top: 40px;
+            font-size: 28px;
+            font-weight: bold;
+            color: #6a1b9a;
         }
     </style>
 </head>
 <body>
 
-    <h1>Beauty of Corn</h1>
+    <div class="container">
+        <h1>Beauty of Corn</h1>
+
+        <!-- Mākslīgā intelekta ģenerēts attēls (vietturis) -->
+        <img src="7b6e3477-bb3a-4e72-8761-4fefc5012555.png" alt="AI ģenerēta kukurūza">
+
+        <ul>
+            <li>🌽 B vitamīni</li>
+            <li>🌽 E vitamīns</li>
+            <li>🌽 K vitamīns</li>
+            <li>🌽 Magnijs</li>
+            <li>🌽 Kālijs</li>
+        </ul>
+
+        <div class="final-text">
+            Jau drīz kukurūza darīs tevi skaistāku!
+        </div>
+    </div>
 
 </body>
 </html>
